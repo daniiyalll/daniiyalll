@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" role="img"><style>
+.speed{stroke-dasharray:14 10;animation:dash 1.1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-24}}
+.spark{transform-origin:center;transform-box:fill-box;animation:spark 1.6s ease-in-out infinite}
+@keyframes spark{0%,100%{transform:scale(.75) rotate(0deg);opacity:.75}50%{transform:scale(1.15) rotate(20deg);opacity:1}}
+.pulse{transform-origin:center;transform-box:fill-box;animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+.floaty{animation:floaty 3.2s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.bar{transform-origin:left;transform-box:fill-box;animation:grow 1.4s ease-out both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+</style><defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8.0" cy="8.0" r="2.4" fill="#141414" opacity="0.1"/></pattern></defs>
+<rect width="1000" height="540" fill="#f7f1e3"/>
+<rect width="1000" height="540" fill="url(#dots)"/>
+<rect x="14" y="14" width="972" height="512" fill="none" stroke="#141414" stroke-width="6"/>
+<rect x="14" y="14" width="972" height="62" fill="#141414"/>
+<text x="42" y="58" font-family="'Arial Black',Impact,Arial,sans-serif" font-weight="900" font-size="34" letter-spacing="3" fill="#f7f1e3">★ ABOUT ME</text>
+<text x="958" y="58" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="22" fill="#e60023">キャラクター</text>
+<rect x="38" y="96" width="292" height="400" fill="#fff" stroke="#141414" stroke-width="5"/>
+<g transform="translate(44,104) scale(1.0)"><g transform="translate(0,0)">
+<circle class="pulse" cx="140" cy="150" r="118" fill="#e60023" opacity=".92"/>
+<circle cx="140" cy="150" r="118" fill="none" stroke="#141414" stroke-width="5"/>
+<line class="speed" x1="6" y1="0" x2="44" y2="0" stroke="#ffffff" stroke-width="3" opacity="0.65" stroke-linecap="round"/><line class="speed" x1="6" y1="30" x2="68" y2="30" stroke="#ffffff" stroke-width="3" opacity="0.65" stroke-linecap="round"/><line class="speed" x1="6" y1="60" x2="76" y2="60" stroke="#ffffff" stroke-width="3" opacity="0.65" stroke-linecap="round"/><line class="speed" x1="6" y1="90" x2="63" y2="90" stroke="#ffffff" stroke-width="3" opacity="0.65" stroke-linecap="round"/><line class="speed" x1="6" y1="120" x2="52" y2="120" stroke="#ffffff" stroke-width="3" opacity="0.65" stroke-linecap="round"/>
+<line class="speed" x1="204" y1="0" x2="242" y2="0" stroke="#ffffff" stroke-width="3" opacity="0.65" stroke-linecap="round"/><line class="speed" x1="204" y1="30" x2="266" y2="30" stroke="#ffffff" stroke-width="3" opacity="0.65" stroke-linecap="round"/><line class="speed" x1="204" y1="60" x2="274" y2="60" stroke="#ffffff" stroke-width="3" opacity="0.65" stroke-linecap="round"/><line class="speed" x1="204" y1="90" x2="261" y2="90" stroke="#ffffff" stroke-width="3" opacity="0.65" stroke-linecap="round"/><line class="speed" x1="204" y1="120" x2="250" y2="120" stroke="#ffffff" stroke-width="3" opacity="0.65" stroke-linecap="round"/>
+<!-- jacket -->
+<path d="M38 360 L62 272 Q140 238 218 272 L242 360 Z" fill="#b8001c" stroke="#141414" stroke-width="5"/>
+<path d="M104 258 L140 318 L176 258 L160 250 L140 282 L120 250 Z" fill="#f7f1e3" stroke="#141414" stroke-width="4"/>
+<path d="M62 272 L104 258 L92 360 L44 360 Z" fill="#141414" opacity=".22"/>
+<!-- neck + face -->
+<rect x="122" y="218" width="36" height="42" fill="#f2b183" stroke="#141414" stroke-width="4"/>
+<path d="M72 108 Q70 196 104 228 Q140 252 176 228 Q210 196 208 108 Q140 78 72 108 Z" fill="#ffd0a3" stroke="#141414" stroke-width="5"/>
+<!-- ears -->
+<circle cx="70" cy="166" r="13" fill="#ffd0a3" stroke="#141414" stroke-width="4"/>
+<circle cx="210" cy="166" r="13" fill="#ffd0a3" stroke="#141414" stroke-width="4"/>
+<!-- spiky hair -->
+<path d="M56 168 L34 92 L66 118 L52 44 L96 92 L104 22 L134 76 L152 10 L168 74 L208 26 L202 94 L244 58 L226 130 L238 176 L206 128 Q196 92 164 104 L146 84 L126 106 Q92 92 74 128 Z" fill="#141414" stroke="#141414" stroke-width="5" stroke-linejoin="round"/>
+<path d="M92 92 L112 52 L124 90 Z M150 88 L176 50 L182 94 Z" fill="#e60023"/>
+<!-- brows + eyes -->
+<path d="M86 152 L126 144" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+<path d="M194 152 L154 144" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+<path d="M90 168 Q106 156 124 168 Q106 180 90 168 Z" fill="#fff" stroke="#141414" stroke-width="4"/>
+<path d="M156 168 Q174 156 190 168 Q174 180 156 168 Z" fill="#fff" stroke="#141414" stroke-width="4"/>
+<circle cx="107" cy="168" r="7" fill="#e60023"/><circle cx="107" cy="168" r="3" fill="#141414"/>
+<circle cx="173" cy="168" r="7" fill="#e60023"/><circle cx="173" cy="168" r="3" fill="#141414"/>
+<!-- nose + grin -->
+<path d="M140 178 L134 196 L144 198" fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+<path d="M108 212 Q140 234 174 210 Q140 222 108 212 Z" fill="#fff" stroke="#141414" stroke-width="4"/>
+<!-- headband tails -->
+<path d="M214 118 Q252 140 246 196 L226 186 Q232 148 206 132 Z" fill="#e60023" stroke="#141414" stroke-width="4"/>
+<polygon class="spark" points="49.0,300.0 38.0,304.0 34.0,315.0 30.0,304.0 19.0,300.0 30.0,296.0 34.0,285.0 38.0,296.0" fill="#ffb703" stroke="#141414" stroke-width="2"/><polygon class="spark" points="262.0,286.0 253.2,289.2 250.0,298.0 246.8,289.2 238.0,286.0 246.8,282.8 250.0,274.0 253.2,282.8" fill="#fff" stroke="#141414" stroke-width="2"/>
+</g></g>
+<rect x="38" y="452" width="292" height="44" fill="#e60023" stroke="#141414" stroke-width="4"/>
+<text x="184" y="482" text-anchor="middle" font-family="'Arial Black',Impact,Arial,sans-serif" font-weight="900" font-size="19" letter-spacing="2" fill="#fff">MAIN CHARACTER</text>
+<rect x="356" y="98" width="600" height="48" fill="#141414" opacity=".06"/>
+<text x="372" y="132" font-family="'Arial Black',Impact,Arial,sans-serif" font-weight="900" font-size="15" letter-spacing="1.5" fill="#e60023">NAME</text>
+<text x="940" y="132" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="24" fill="#141414">DANIYAL BADSHAH</text>
+<line x1="372" y1="146" x2="940" y2="146" stroke="#141414" stroke-width="2" stroke-dasharray="3 6" opacity=".45"/>
+<text x="372" y="184" font-family="'Arial Black',Impact,Arial,sans-serif" font-weight="900" font-size="15" letter-spacing="1.5" fill="#e60023">CLASS</text>
+<text x="940" y="184" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="24" fill="#141414">AI / ML DEVELOPER</text>
+<line x1="372" y1="198" x2="940" y2="198" stroke="#141414" stroke-width="2" stroke-dasharray="3 6" opacity=".45"/><rect x="356" y="202" width="600" height="48" fill="#141414" opacity=".06"/>
+<text x="372" y="236" font-family="'Arial Black',Impact,Arial,sans-serif" font-weight="900" font-size="15" letter-spacing="1.5" fill="#e60023">LEVEL</text>
+<text x="940" y="236" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="24" fill="#141414">SEM 5 / 8 – BS AI</text>
+<line x1="372" y1="250" x2="940" y2="250" stroke="#141414" stroke-width="2" stroke-dasharray="3 6" opacity=".45"/>
+<text x="372" y="288" font-family="'Arial Black',Impact,Arial,sans-serif" font-weight="900" font-size="15" letter-spacing="1.5" fill="#e60023">GUILD</text>
+<text x="940" y="288" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="19" fill="#141414">COMSATS ISLAMABAD · ATTOCK CAMPUS</text>
+<line x1="372" y1="302" x2="940" y2="302" stroke="#141414" stroke-width="2" stroke-dasharray="3 6" opacity=".45"/><rect x="356" y="306" width="600" height="48" fill="#141414" opacity=".06"/>
+<text x="372" y="340" font-family="'Arial Black',Impact,Arial,sans-serif" font-weight="900" font-size="15" letter-spacing="1.5" fill="#e60023">BASE</text>
+<text x="940" y="340" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="24" fill="#141414">PAKISTAN</text>
+<line x1="372" y1="354" x2="940" y2="354" stroke="#141414" stroke-width="2" stroke-dasharray="3 6" opacity=".45"/>
+<text x="372" y="392" font-family="'Arial Black',Impact,Arial,sans-serif" font-weight="900" font-size="15" letter-spacing="1.5" fill="#e60023">STATUS</text>
+<text x="940" y="392" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="24" fill="#141414">OPEN TO OPPORTUNITIES</text>
+<line x1="372" y1="406" x2="940" y2="406" stroke="#141414" stroke-width="2" stroke-dasharray="3 6" opacity=".45"/><rect x="356" y="410" width="600" height="48" fill="#141414" opacity=".06"/>
+<text x="372" y="444" font-family="'Arial Black',Impact,Arial,sans-serif" font-weight="900" font-size="15" letter-spacing="1.5" fill="#e60023">QUEST CLEARED</text>
+<text x="940" y="444" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="19" fill="#141414">ML INTERN @ EZITECH · JUL–SEP 2026</text>
+<line x1="372" y1="458" x2="940" y2="458" stroke="#141414" stroke-width="2" stroke-dasharray="3 6" opacity=".45"/>
+</svg>
