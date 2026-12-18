@@ -12,9 +12,11 @@
 
 <img src="assets/skills.svg" width="100%" alt="Power levels: Python, Machine Learning, Flask, FastAPI, PostgreSQL, JavaScript, Node/Express, Bootstrap 5"/>
 
-<a href="https://github.com/daniiyalll">
-  <img src="assets/connect.svg" width="100%" alt="Let's build something epic together — GitHub @daniiyalll"/>
+<a href="https://daniiyalll.github.io/">
+  <img src="assets/connect.svg" width="100%" alt="Let's build something epic together — Portfolio at daniiyalll.github.io"/>
 </a>
+
+**[🌐 Portfolio — daniiyalll.github.io](https://daniiyalll.github.io/)** · **[🐙 GitHub @daniiyalll](https://github.com/daniiyalll)**
 
 *Next chapter loading…* 📖
 
