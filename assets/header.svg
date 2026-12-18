@@ -14,6 +14,17 @@
 <rect width="1000" height="310" fill="url(#dots)"/>
 <circle class="pulse" cx="796" cy="128" r="112" fill="#e60023"/>
 <circle cx="796" cy="128" r="112" fill="none" stroke="#f7f1e3" stroke-width="5"/>
+<g transform="translate(796,122) scale(0.58) translate(-140,-150)">
+<path d="M52 330 L76 262 Q140 240 204 262 L228 330 Z" fill="#1c2340" stroke="#141414" stroke-width="6"/>
+<rect x="124" y="214" width="32" height="40" fill="#eebd93" stroke="#141414" stroke-width="4"/>
+<path d="M74 104 Q72 188 102 224 Q140 254 178 224 Q208 188 206 104 Q140 76 74 104 Z" fill="#ffe0bd" stroke="#141414" stroke-width="5"/>
+<path d="M60 154 L36 82 L72 106 L58 30 L102 80 L112 4 L138 64 L162 0 L178 62 L216 10 L210 78 L250 36 L232 108 L254 82 L228 156 L212 126 L196 152 L180 120 L162 148 L146 118 L128 146 L112 118 L94 148 L80 122 L66 150 Z" fill="#f8fafc" stroke="#141414" stroke-width="5" stroke-linejoin="round"/>
+<path d="M62 142 Q140 128 218 142 L214 184 Q140 196 66 184 Z" fill="#101014" stroke="#141414" stroke-width="5"/>
+<path d="M84 146 L98 118 L112 144 L128 116 L142 142 L158 116 L172 144 L188 120 L198 146 L182 136 L166 152 L148 134 L130 152 L112 134 L96 152 Z" fill="#ffffff" stroke="#141414" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M112 226 Q142 242 172 222" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+<path d="M96 268 L108 224 L128 254 L118 288 Z M184 268 L172 224 L152 254 L162 288 Z" fill="#232c52" stroke="#141414" stroke-width="4"/>
+</g>
+
 <line class="speed" x1="28" y1="34" x2="132" y2="34" stroke="#ffffff" stroke-width="3" opacity="0.35" stroke-linecap="round"/><line class="speed" x1="28" y1="50" x2="196" y2="50" stroke="#ffffff" stroke-width="3" opacity="0.35" stroke-linecap="round"/><line class="speed" x1="28" y1="66" x2="217" y2="66" stroke="#ffffff" stroke-width="3" opacity="0.35" stroke-linecap="round"/><line class="speed" x1="28" y1="82" x2="182" y2="82" stroke="#ffffff" stroke-width="3" opacity="0.35" stroke-linecap="round"/><line class="speed" x1="28" y1="98" x2="152" y2="98" stroke="#ffffff" stroke-width="3" opacity="0.35" stroke-linecap="round"/>
 <line class="speed" x1="600" y1="240" x2="694" y2="240" stroke="#ffffff" stroke-width="3" opacity="0.28" stroke-linecap="round"/><line class="speed" x1="600" y1="255" x2="751" y2="255" stroke="#ffffff" stroke-width="3" opacity="0.28" stroke-linecap="round"/><line class="speed" x1="600" y1="269" x2="770" y2="269" stroke="#ffffff" stroke-width="3" opacity="0.28" stroke-linecap="round"/><line class="speed" x1="600" y1="284" x2="738" y2="284" stroke="#ffffff" stroke-width="3" opacity="0.28" stroke-linecap="round"/>
 <rect x="42" y="34" width="196" height="38" fill="#e60023" stroke="#f7f1e3" stroke-width="3" transform="rotate(-2 140 53)"/>
